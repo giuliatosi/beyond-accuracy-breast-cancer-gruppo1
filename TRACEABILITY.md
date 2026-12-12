@@ -228,7 +228,7 @@ At the thresholds reported in the notebook (0.10, 0.15, 0.20, 0.25 and 0.30), th
 
 | Date | Who | What changed |
 |---|---|---|
-| 14 Dec 2026 | Project team | Final revision: robustness and fairness details added |
+| 14 Dec 2026 | Project team | Robustness extended with the distance from the decision threshold for the patients who change risk class; fairness extended with the exact pairwise tests for Race and Age |
 | 3 Dec 2026 | Project team | Final revision: notebooks merged with unified section numbering, all outputs saved and checked, provenance notes and text aligned, library versions pinned |
 | 27 Nov 2026 | Project team | FUTURE-AI assessment section added: explainability (coefficients, SHAP), fairness by race, age and marital status, robustness to splits and perturbed inputs, usability |
 | 20 Nov 2026 | Project team | Final pipeline restructured: hyperparameter grid (`C`, `l1_ratio`, `class_weight`), nested cross-validation, sigmoid calibration inside each fold, Youden threshold on calibrated OOF, final test evaluation and DCA |
